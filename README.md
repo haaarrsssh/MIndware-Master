@@ -20,15 +20,7 @@ conda create -n mindware python=3.7 -y
 conda activate mindware
 pip install --upgrade pip setuptools
 
-# Install from PyPI
-pip install mindware
 
-# Or install from source
-git clone https://github.com/thomas-young-2013/mindware.git
-cd mindware
-cat requirements/main.txt | xargs -n 1 -L 1 pip install
-python setup.py install
-```
 
 Troubleshooting and advanced setup (e.g., `pyrfr`, macOS OpenMP) are covered in the docs:
 - English: `docs/en/installation/installation_guide.md`
